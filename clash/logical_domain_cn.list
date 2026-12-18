@@ -110323,6 +110323,7 @@ adservice.google.com
 amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 amp-api-edge-lb.itunes-apple.com.akadns.net
 amp-api-edge.apps.apple.com
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api-search-edge.apps.apple.com
 amp-api-updates.apps.apple.com
@@ -110434,6 +110435,7 @@ dc1-st.ksn.kaspersky-labs.com
 dc1.ksn.kaspersky-labs.com
 dd-cdn.origin-apple.com.akadns.net
 dejavu.apple.com
+developer.microsoft.com
 devimages-cdn.apple.com
 devstreaming-cdn.apple.com
 dg-meta.video.google.com
@@ -110623,6 +110625,7 @@ mvod.itunes.apple.com
 myapp.itunes.apple.com
 myvs.download.prss.microsoft.com
 mzstorekit.itunes.apple.com
+np-edge.itunes.apple.com
 o.pki.goog
 ocsp.apple.com
 ocsp.pki.goog
@@ -110664,6 +110667,7 @@ pd-nk.itunes.apple.com
 pd.itunes.apple.com
 performanceparameters.googleapis.com
 pki-goog.l.google.com
+play-edge.itunes.apple.com
 play.itunes.apple.com
 play.music.apple.com
 podcasts.apple.com
@@ -110720,6 +110724,7 @@ s4.mzstatic.com
 s5.mzstatic.com
 safebrowsing-cache.google.com
 safebrowsing.googleapis.com
+sandbox.itunes.apple.com
 sdx.microsoft.com
 se-edge.itunes.apple.com
 se2.itunes.apple.com
